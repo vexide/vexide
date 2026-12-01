@@ -101,8 +101,10 @@ pub use vexide_startup::allocator;
 ///
 /// This module is meant to be glob imported.
 pub mod prelude {
+    #[doc(no_inline)]
     #[cfg(feature = "core")]
     pub use crate::competition::{Compete, CompeteExt};
+    #[doc(no_inline)]
     #[cfg(feature = "devices")]
     pub use crate::{
         adi::{
@@ -141,6 +143,7 @@ pub mod prelude {
             vision::VisionSensor,
         },
     };
+    #[doc(no_inline)]
     #[cfg(feature = "async")]
     pub use crate::{
         runtime::block_on,
