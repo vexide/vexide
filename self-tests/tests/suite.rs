@@ -50,6 +50,7 @@ async fn main(peripherals: Peripherals) {
         test!(std_sync::test_duration_zero_no_yield),
         test!(isr::test_irqs_received),
         test!(isr::test_irq_atomic_flag_wakes_main),
+        test!(build_id::test_build_id_present),
     ];
     let num_tests = tests.len();
     let result = libtest_mimic::run(&args, tests);
